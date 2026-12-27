@@ -1,0 +1,34 @@
+# Reverse engineering lab: C and x86-64 assembly
+
+My practice for learning reverse engineering from the ground up: first C and memory, then assembly. Each day has one idea, the practice, and what I took away from it, including what I got wrong at first. I started this lab after taking an exam blind.
+
+This repo will be updated as I add new lessons and exercises.
+
+## How I work
+
+I prepare the lessons, exercises and corrections with help from an AI (Claude). The answers and solutions are mine. The binaries I analyze are either compiled by me or freely distributed crackmes.
+
+## Running the code
+
+You need Linux x86-64, `gcc`, `make` and `gdb`. In each day's code folder:
+
+```sh
+make test
+```
+
+The tests run with AddressSanitizer and UBSan: reading outside an array or overflowing a signed integer counts as a failure.
+
+## Days
+
+| Day | Topic | Practice |
+|---|---|---|
+| [2026-12-23](days/2026-12-23/README.md) | Starting point | `my_strlen` |
+| [2026-12-27](days/2026-12-27/README.md) | How much space everything takes | Inspecting memory with gdb, `count_char` and `sum_array` |
+
+## Lessons
+
+1. [Sizes](lessons/01-sizes.md)
+
+## License
+
+[MIT](LICENSE).
