@@ -24,10 +24,12 @@ The tests run with AddressSanitizer and UBSan: reading outside an array or overf
 |---|---|---|
 | [2026-12-23](days/2026-12-23/README.md) | Starting point | `my_strlen` |
 | [2026-12-27](days/2026-12-27/README.md) | How much space everything takes | Inspecting memory with gdb, `count_char` and `sum_array` |
+| [2026-12-28](days/2026-12-28/README.md) | Hexadecimal and bits | gdb as a calculator, `high_digit`, `low_digit` and `count_bits` |
 
 ## Lessons
 
 1. [Sizes](lessons/01-sizes.md)
+2. [Hexadecimal and bits](lessons/02-hex-and-bits.md)
 
 ## License
 
