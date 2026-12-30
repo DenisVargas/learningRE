@@ -1,0 +1,4 @@
+#!/bin/sh
+# Checks the message with commitlint. Install once: pnpm --dir .commitlint install
+root=$(git rev-parse --show-toplevel)
+exec "$root/.commitlint/node_modules/.bin/commitlint" --cwd "$root/.commitlint" < "$1"
